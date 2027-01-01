@@ -1,25 +1,58 @@
-# Planner Application
-### Description: 
-- Personal desktop planner application utilized by the user to create and track personalized events. The Planner automatically identifies the current day, week, month from the user's machine and displaces the related data/events in the application. Events contain a variety of different options at creation allowing the user to generate events that are clear and descriptive. The planner has different views that present the saved events in different formats, providing varying amounts of detail for each view.
-## Basic Functionality
-- Create user account
-- Login via user account
-- Create Events for planner
-- View events in planner:
-  - Day view
-  - Week view
-  - Month view
-- Check for existing conflicts in planner
-- View event details
-- Delete Events
-- Delete user account
-- Change user account credencials
+# Java Daily Planner Application
 
-## How to build / run .jar
-- Clone the repository
-- Open the repository via NetBeans or other IDE
-- Open the project in the IDE
-- Right click project dir (may be different based on IDE)
-- Select "Clean and Build"
-- Open the "target" directory and execute the .jar file located there
-   - "target" dir located at the same level as the "src" dir.
+**Portfolio Case Study:** [Java Daily Planner](https://acoggins2022.github.io/project-planner.html) | **Portfolio:** [https://acoggins2022.github.io](https://acoggins2022.github.io)
+
+## Description
+
+A personal desktop planner application built with **Java 21**, **Swing GUI**, and **Apache Maven** for creating and tracking personalized events. The planner automatically identifies the current day, week, and month from the user's machine and displays the related events in the interface. Events support customizable metadata (title, date, time, priority, status, and description), and users can switch between daily, weekly, and monthly views.
+
+## Basic Functionality
+
+* Create user account and log in with unique username validation
+* Create, view, and delete planner events
+* Switch between multiple calendar views:
+  * Day view
+  * Week view
+  * Month view
+* Check for scheduling conflicts across events
+* View detailed event information
+* Manage account credentials and delete user accounts
+* Persist user accounts and events locally via Java Serialization
+
+## Architecture & Technologies
+
+* **Language & Build:** Java 21, Apache Maven (`pom.xml`)
+* **UI Toolkit:** Java Swing
+* **Design Patterns:**
+  * **Strategy** (`cop4331.CalendarStrategy`) for interchangeable daily, weekly, and monthly views
+  * **Composite** (`cop4331.EventComposite`) for event modeling and conflict detection
+  * **Decorator** (`cop4331.CurrentDateDecorator`) for current day and week date tracking
+* **Persistence:** Java Serialization (`ObjectOutputStream` / `ObjectInputStream`)
+
+## Prerequisites
+
+* **Java Development Kit (JDK) 21** or newer
+* **Apache Maven 3.x**
+
+## How to Build & Run
+
+### Command Line (Maven)
+
+```bash
+git clone https://github.com/acoggins2022/COP4331_Project.git
+cd COP4331_Project
+mvn clean package
+java -jar target/Project_COP4331-1.0-SNAPSHOT.jar
+```
+
+### IDE (NetBeans / IntelliJ IDEA / Eclipse)
+
+1. Clone the repository and open it as a Maven project in your IDE.
+2. Run **Clean and Build** (or `mvn clean package`).
+3. Execute the generated JAR inside `target/` (`Project_COP4331-1.0-SNAPSHOT.jar`).
+
+## Project Documentation
+
+* [Application Requirements (PDF)](./docs/Application%20Requirements.pdf)
+* [Design Specification (PDF)](./docs/Design%20Specification.pdf)
+* [Final Report (PDF)](./docs/Final%20Report.pdf)

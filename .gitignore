@@ -1,1 +1,21 @@
+# Maven build output
 /target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# OS metadata
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
